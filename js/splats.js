@@ -12,6 +12,7 @@
   const canvas = document.getElementById("splats");
   const ctx = canvas.getContext("2d");
   const links = document.querySelector(".masthead .links");
+  const portraitControls = document.querySelector(".portrait-controls");
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
@@ -49,11 +50,11 @@
     };
   }).sort((a, b) => b.depth - a.depth);
 
-  // Keeps the farthest, densest splats just below the links, so they never sit behind text.
-  function horizonBelowLinks() {
+  // Keeps the farthest, densest splats just below the links and the portrait, never behind them.
+  function horizonBelowText() {
     const box = canvas.getBoundingClientRect();
-    const clear = (links.getBoundingClientRect().bottom - box.top) / box.height + 0.03;
-    return clear - NEAR_DROP / FARTHEST;
+    const lowest = Math.max(...[links, portraitControls].map((e) => e.getBoundingClientRect().bottom));
+    return (lowest - box.top) / box.height + 0.03 - NEAR_DROP / FARTHEST;
   }
 
   let horizon = 0;
@@ -101,7 +102,7 @@
   new ResizeObserver(() => {
     canvas.width = canvas.clientWidth * RESOLUTION;
     canvas.height = canvas.clientHeight * RESOLUTION;
-    horizon = horizonBelowLinks();
+    horizon = horizonBelowText();
     draw(elapsed / 1000, still ? 1 : Math.min(elapsed / SETTLE_MS, 1));
   }).observe(canvas);
 
