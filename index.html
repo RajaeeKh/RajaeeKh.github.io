@@ -2,184 +2,135 @@
 <html lang="en">
 
 <head>
-
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Rajaei Khatib</title>
-  <meta content="" name="descriptison">
-  <meta content="" name="keywords">
-
-  <!-- Custom fonts for this theme -->
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous"/> 
-  <!-- ronnen -->
-  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Dosis:400,700" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
-
-  <!-- Favicons -->
-  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
-
-  <!-- Theme CSS -->
-  <link href="css/freelancer.css" rel="stylesheet">
-
+  <meta name="description" content="Rajaei Khatib, Electrical Engineering Ph.D. student at Tel-Aviv University, researching new 3D representations and their integration with Generative AI.">
   <meta name="google-site-verification" content="IU_p_Bh23c57bWY86GozeURarZu86wzat37izaia0f4" />
 
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d6072'/%3E%3Ctext x='16' y='23' font-family='Didot,Georgia,serif' font-size='20' text-anchor='middle' fill='%23fff'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/splats.js" defer></script>
 </head>
 
-<body id="page-top">
-  <!-- Navigation -->
-  <nav class="navbar navbar-expand-lg bg-secondary fixed-top" id="mainNav">
-    <div class="container">
-      <a class="navbar-brand js-scroll-trigger" href="index.html">Rajaei Khatib</a>
-      <button class="navbar-toggler navbar-toggler-right text-uppercase bg-secondary text-white rounded" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-        Menu
-        <i class="fas fa-bars"></i>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ml-auto">
+<body>
+  <header class="masthead">
+    <canvas id="splats" aria-hidden="true"></canvas>
+    <div class="masthead-inner">
+      <div>
+        <h1>Rajaei Khatib</h1>
+        <p class="tagline">Exploring new 3D representations, and their integration with Generative AI.</p>
+        <ul class="links">
+          <li><a href="mailto:rajaee.kh@gmail.com">Email</a></li>
+          <li><a href="https://scholar.google.co.il/citations?user=aqwP8rwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://github.com/RajaeeKh" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/rajaei-khatib-084838135/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://twitter.com/rajaei_khatib" target="_blank" rel="noopener">Twitter</a></li>
         </ul>
       </div>
+      <img class="portrait" src="img/portrait.webp" width="760" height="950" alt="Rajaei Khatib in front of a colourful seaside village" fetchpriority="high">
     </div>
-  </nav>
-
-  <!-- Masthead -->
-  <header class="masthead bg-primary text-center">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-5 element">
-          <!-- Masthead Avatar Image -->
-          <img class="img-fluid" src="img/IMG_7590 2.jpeg" alt="">
-        </div>
-
-        
-        <div class="col-md-5 element text-left text-black">
-
-          <div class="personal-name">
-
-
-            <h2 class="name-title masthead-heading mt-4 mb-4">
-              Rajaei Khatib
-            </h2>
-
-
-          </div>
-
-          
-          <div class="mt-2 mb-1">
-
-            <a class="btn btn-outline-primary btn-social ml-1 mb-1" href="mailto:rajaee.kh@gmail.com">
-              <i class="fas fa-envelope"></i>
-            </a>
-            <a class="btn btn-outline-primary btn-social ml-1 mb-1" href="https://www.linkedin.com/in/rajaei-khatib-084838135/" target="_blank">
-              <i class="fab fa-fw fa-linkedin-in"></i>
-            </a>
-            <a class="btn btn-outline-primary btn-social ml-1 mb-1" href="https://twitter.com/rajaei_khatib" target="_blank">
-              <i class="fab fa-twitter"></i>
-            </a>
-            <!-- <a href="#"><i class="fas fa-graduation-cap"></i><span class="label"></span></a> -->
-            <a class="btn btn-outline-primary btn-social ml-1 mb-1" href="https://scholar.google.co.il/citations?user=aqwP8rwAAAAJ&hl=en" target="_blank">
-              <i class="fas fa-graduation-cap"></i>
-            </a>
-            <a class="btn btn-outline-primary btn-social ml-1 mb-1" href="https://github.com/RajaeeKh" target="_blank">
-              <i class="fab fa-github"></i>
-            </a>
-
-            
-          </div>
-
-          <p class ="perosnal-info"> 
-            I am an Electrical Engineering Ph.D. student at Tel-Aviv University, advised by Prof. Raja Giryes.<br><br>
-            My research is in the area of Artificial Intelligence and it focuses on the usage of 3D data.
-            My research goal is to explore new 3D representations, and their integration with Generative AI methods such as Diffusion Models.
-            Our vision is to use this unique integration in order to take the current 3D solutions a step forward.<br><br>
-
-            In the meanwhile, I also serve as a Lecturer for the Python Programming course.<br><br>
-
-            Previously, I obtained a B.Sc. (Cum Laude) and M.Sc. from the department of Computer Science at the Technion, where I was advised by Prof. Michael Elad.
-            My M.Sc. thesis was about unfolding greedy sparse pursuit algorithms into deep neural networks
-
-          </p> 
-        </div>
-      </div>
-    </div>
-    <section class="page-section portfolio" id="portfolio">
-      <div class="container">
-
-        <!-- Portfolio Section Heading -->
-<!--        <h2 class="page-section-heading text-center text-uppercase mb-6">Publications</h2>-->
-        <h2 class="text-center text-uppercase mb-6">Publications</h2>
-
-
-        <div class="row mb-6">
-
-          <div class="col-md-10 col-lg-10">
-            <div class="portfolio-label">SepGen: Multi-Stem Audio-Video Separation and Generation in a Single Model</div>
-            <div class="portfolio-authors">Aviad Dahan, <b>Rajaei Khatib</b>, Yonatan Bitton, Idan Szpektor, Lior Wolf and Raja Giryes</div>
-            <div class="portfolio-subtitle">ICLR 2027</div>
-            <div>
-              <input type="button" value="Paper" style="display: block; margin: 0 auto;" onclick="window.location.href='https://sepgen.github.io/'">
-            </div>
-          </div>
-
-          <div class="col-md-10 col-lg-10">
-            <div class="portfolio-label">DIP-GS: Deep Image Prior For Gaussian Splatting Sparse View Recovery</div>
-            <div class="portfolio-authors"><b>Rajaei Khatib</b> and Raja Giryes</div>
-            <div class="portfolio-subtitle">Preprint 2026</div>
-            <div>
-              <input type="button" value="Paper" style="display: block; margin: 0 auto;" onclick="window.location.href='https://rajaeekh.github.io/dipgs_web/'">
-            </div>
-          </div>
-
-          <div class="col-md-10 col-lg-10">
-            <div class="portfolio-label">Audiodream – Audio to 3d Generative Model</div>
-            <div class="portfolio-authors">Ariel Kantorovich, Keren Ayalon, <b>Rajaei Khatib</b> and, Raja Giryes</div>
-            <div class="portfolio-subtitle">Preprint 2025</div>
-            <div>
-              <input type="button" value="Paper" style="display: block; margin: 0 auto;" onclick="window.location.href='https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5219420'">
-            </div>
-          </div>
-
-          <div class="col-md-10 col-lg-10">
-            <div class="portfolio-label">TriNeRFLet: A Wavelet Based Triplane NeRF Representation</div>
-            <div class="portfolio-authors"><b>Rajaei Khatib</b> and Raja Giryes</div>
-                       <div class="portfolio-subtitle">ECCV 2024</div>
-            <div>
-              <input type="button" value="Paper" style="display: block; margin: 0 auto;" onclick="window.location.href='https://rajaeekh.github.io/trinerflet-web/'">
-            </div>
-          </div>
-          <!-- <div class="container">
-              <div class="center">
-
-                <button>Website</button>
-              </div>
-            </div> -->
-
-          <div class="col-md-10 col-lg-10">
-<!--            <div class="portfolio-item portfolio-item-research mx-auto" data-toggle="modal" data-target="#wordasimage">-->
-<!--              <img class="img-fluid" src="img/figure/KP_CBW_BF_2_wide.png" alt="">-->
-<!--            </div>-->
-            <div class="portfolio-label">Learned Greedy Method (LGM): A Novel Neural Architecture for Sparse Coding and Beyond</div>
-            <div class="portfolio-authors"><b>Rajaei Khatib</b>, Dror Simon and Michael Elad.</div>
-            <div class="portfolio-subtitle">JVCIR 2021</div>
-            <div>
-              <input type="button" value="Paper" style="display: block; margin: 0 auto;" onclick="window.location.href='https://www.sciencedirect.com/science/article/abs/pii/S1047320321000560'">
-            </div>
-          </div>
-
-
-        </div>
-    </section>
   </header>
-<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
 
-<script data-goatcounter="https://rajaeekh.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+  <main>
+    <section class="section about">
+      <h2>About</h2>
+      <div class="about-text">
+        <p>I am an Electrical Engineering Ph.D. student at Tel-Aviv University, advised by Prof. Raja Giryes.</p>
+        <p>
+          My research is in the area of Artificial Intelligence and it focuses on the usage of 3D data.
+          My research goal is to explore new 3D representations, and their integration with Generative AI methods such as Diffusion Models.
+          Our vision is to use this unique integration in order to take the current 3D solutions a step forward.
+        </p>
+        <p>In the meanwhile, I also serve as a Lecturer for the Python Programming course.</p>
+        <p>
+          Previously, I obtained a B.Sc. (Cum Laude) and M.Sc. from the department of Computer Science at the Technion, where I was advised by Prof. Michael Elad.
+          My M.Sc. thesis was about unfolding greedy sparse pursuit algorithms into deep neural networks.
+        </p>
+      </div>
+    </section>
 
+    <section class="section">
+      <h2>Publications</h2>
+
+      <article class="publication">
+        <div class="preview"><img src="img/publications/sepgen.webp" width="640" height="427" loading="lazy" alt="Street scene with a jeep and a taxi, each marked as a separate sound source"></div>
+        <div>
+          <h3>SepGen: Multi-Stem Audio-Video Separation and Generation in a Single Model</h3>
+          <p class="authors">Aviad Dahan, <b>Rajaei Khatib</b>, Yonatan Bitton, Idan Szpektor, Lior Wolf and Raja Giryes</p>
+          <p class="venue">ICLR 2027</p>
+          <ul class="links">
+            <li><a href="https://sepgen.github.io/">Project page</a></li>
+            <li><a href="https://arxiv.org/abs/2610.11361">Paper</a></li>
+            <li><a href="https://github.com/AviadDahan/SepGen">Code</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="publication">
+        <div class="preview"><img src="img/publications/dipgs.webp" width="640" height="427" loading="lazy" alt="Garden scene rebuilt from a few camera views, half rendered and half coloured by the view each Gaussian came from"></div>
+        <div>
+          <h3>DIP-GS: Deep Image Prior For Gaussian Splatting Sparse View Recovery</h3>
+          <p class="authors"><b>Rajaei Khatib</b> and Raja Giryes</p>
+          <p class="venue">Preprint 2026</p>
+          <ul class="links">
+            <li><a href="https://rajaeekh.github.io/dipgs_web/">Project page</a></li>
+            <li><a href="https://arxiv.org/abs/2508.07372">Paper</a></li>
+            <li><a href="https://github.com/RajaeeKh/DIPGS">Code</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="publication">
+        <div class="preview"><img src="img/publications/audiodream.svg" width="640" height="427" loading="lazy" alt=""></div>
+        <div>
+          <h3>Audiodream – Audio to 3d Generative Model</h3>
+          <p class="authors">Ariel Kantorovich, Keren Ayalon, <b>Rajaei Khatib</b> and Raja Giryes</p>
+          <p class="venue">Preprint 2025</p>
+          <ul class="links">
+            <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5219420">Paper</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="publication">
+        <div class="preview"><img src="img/publications/trinerflet.webp" width="640" height="427" loading="lazy" alt="Rendered 3D reconstruction of a sailing ship on water"></div>
+        <div>
+          <h3>TriNeRFLet: A Wavelet Based Triplane NeRF Representation</h3>
+          <p class="authors"><b>Rajaei Khatib</b> and Raja Giryes</p>
+          <p class="venue">ECCV 2024</p>
+          <ul class="links">
+            <li><a href="https://rajaeekh.github.io/trinerflet-web/">Project page</a></li>
+            <li><a href="https://arxiv.org/abs/2401.06191">Paper</a></li>
+            <li><a href="https://github.com/RajaeeKh/TriNerfLet">Code</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="publication">
+        <div class="preview"><img src="img/publications/lgm.webp" width="640" height="427" loading="lazy" alt="Landscape photo, rainy on the left and with the rain removed on the right"></div>
+        <div>
+          <h3>Learned Greedy Method (LGM): A Novel Neural Architecture for Sparse Coding and Beyond</h3>
+          <p class="authors"><b>Rajaei Khatib</b>, Dror Simon and Michael Elad</p>
+          <p class="venue">JVCIR 2021</p>
+          <ul class="links">
+            <li><a href="https://www.sciencedirect.com/science/article/abs/pii/S1047320321000560">Paper</a></li>
+            <li><a href="https://arxiv.org/abs/2010.07069">arXiv</a></li>
+          </ul>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Get in touch: <a href="mailto:rajaee.kh@gmail.com">rajaee.kh@gmail.com</a></p>
+  </footer>
+
+  <script data-goatcounter="https://rajaeekh.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 
 </html>
